@@ -19,20 +19,20 @@
     <tags>nanoFramework C# csharp netmf netnf m5stack M5Core</tags>
     <dependencies>
       <group targetFramework=".NETnanoFramework1.0">
-        <dependency id="nanoFramework.CoreLibrary" version="2.0.0-preview.110" />
-        <dependency id="nanoFramework.Graphics" version="2.0.0-preview.38" />
-        <dependency id="nanoFramework.Hardware.Esp32" version="2.0.0-preview.18" />
+        <dependency id="nanoFramework.CoreLibrary" version="2.0.0-preview.125" />
+        <dependency id="nanoFramework.Graphics" version="2.0.0-preview.45" />
+        <dependency id="nanoFramework.Hardware.Esp32" version="2.0.0-preview.22" />
         <dependency id="nanoFramework.Iot.Device.Bmm150" version="2.0.0-preview.150" />
         <dependency id="nanoFramework.Iot.Device.Button" version="2.0.0-preview.150" />
         <dependency id="nanoFramework.Iot.Device.Buzzer" version="2.0.0-preview.150" />
         <dependency id="nanoFramework.Iot.Device.Ip5306" version="2.0.0-preview.150" />
         <dependency id="nanoFramework.Iot.Device.Mpu6886" version="2.0.0-preview.150" />
-        <dependency id="nanoFramework.System.Device.Adc" version="2.0.0-preview.14" />
-        <dependency id="nanoFramework.System.Device.Dac" version="2.0.0-preview.7" />
-        <dependency id="nanoFramework.System.Device.Spi" version="2.0.0-preview.31" />
+        <dependency id="nanoFramework.System.Device.Adc" version="2.0.0-preview.19" />
+        <dependency id="nanoFramework.System.Device.Dac" version="2.0.0-preview.13" />
+        <dependency id="nanoFramework.System.Device.Spi" version="2.0.0-preview.32" />
         <dependency id="nanoFramework.System.Diagnostics.Stopwatch" version="2.0.0-preview.147" />
-        <dependency id="nanoFramework.System.IO.Ports" version="2.0.0-preview.38" />
-        <dependency id="nanoFramework.System.IO.FileSystem" version="2.0.0-preview.30" />
+        <dependency id="nanoFramework.System.IO.Ports" version="2.0.0-preview.44" />
+        <dependency id="nanoFramework.System.IO.FileSystem" version="2.0.0-preview.34" />
       </group>
     </dependencies>
   </metadata>
