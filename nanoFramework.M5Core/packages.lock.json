@@ -4,21 +4,21 @@
     ".NETnanoFramework,Version=v1.0": {
       "Microsoft.Build.Tasks.Git": {
         "type": "Direct",
-        "requested": "[10.0.404, 10.0.404]",
-        "resolved": "10.0.404",
-        "contentHash": "SMywJ542jorXpeGtJUMSYmZ9i/FxT8tc0qkbIGI3amqh0Wl7AKDYRfFNzImVGeLT8mkUPTRgpoWHgxoZQT1b5A=="
+        "requested": "[10.0.405, 10.0.405]",
+        "resolved": "10.0.405",
+        "contentHash": "KY58UZB0gp8Zp9pFSOWCirB8Mz89uC4k2AFeusiW6scUxmVwFXoJ70IaWUiWswHorAQcP+r9mLma3X+jGrmcjQ=="
       },
       "Microsoft.SourceLink.Common": {
         "type": "Direct",
-        "requested": "[10.0.404, 10.0.404]",
-        "resolved": "10.0.404",
-        "contentHash": "jQuH8U7EpZEO7XrV3Ql7PvgpyQGsytm74HNawvOdgKGQc97x8bLDlxGx4pT2kCU+3lLu/f42jEoKixGMkm8Ynw=="
+        "requested": "[10.0.405, 10.0.405]",
+        "resolved": "10.0.405",
+        "contentHash": "5rwiiqDPE9TZV6okxX+ymeRSZHqy+VYtZxow5BwOIOWwMXBiFk+uNtiky617bnVrSLgcgCq5LrHQc64Hw4u62g=="
       },
       "Microsoft.SourceLink.GitHub": {
         "type": "Direct",
-        "requested": "[10.0.404, 10.0.404]",
-        "resolved": "10.0.404",
-        "contentHash": "2zWwk1VVU66YJeCkKbZbEuc3I9quqWrd8u7jQrj87y89Cb21QRcua04rX60u6hXUZvCs7w8vLbh6BwRzVtoG7g=="
+        "requested": "[10.0.405, 10.0.405]",
+        "resolved": "10.0.405",
+        "contentHash": "+yusKrR8HFKINf3nvxVEB3dv+whKC9QO0f/6fMkZuCN5uVSc70iwBfwSRlgvRvAQw/JTqgDdMHe7iopFtQf7WQ=="
       },
       "nanoFramework.CoreLibrary": {
         "type": "Direct",
