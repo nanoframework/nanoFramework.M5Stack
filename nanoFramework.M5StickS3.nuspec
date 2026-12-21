@@ -21,7 +21,7 @@
       <dependency id="nanoFramework.CoreLibrary" version="1.17.12" />
       <dependency id="nanoFramework.Graphics" version="1.2.55" />
       <dependency id="nanoFramework.Hardware.Esp32" version="1.6.42" />
-      <dependency id="nanoFramework.Iot.Device.Button" version="1.2.1040" />
+      <dependency id="nanoFramework.Iot.Device.Button" version="1.2.1101" />
       <dependency id="nanoFramework.Iot.Device.Bmi270" version="1.0.57" />
       <dependency id="nanoFramework.Iot.Device.Common.NumberHelper" version="1.2.862" />
       <dependency id="nanoFramework.Iot.Device.M5Pm1" version="1.0.30" />
