@@ -40,15 +40,15 @@
       },
       "nanoFramework.Iot.Device.Bmi270": {
         "type": "Direct",
-        "requested": "[1.0.57, 1.0.57]",
-        "resolved": "1.0.57",
-        "contentHash": "D4Z2cEMtGPVGqlnajfeRM1OHlwXRE6h3ym9p+87NUi9YyLvwyX1LGgnJbu+7RzimXuvkZcv85QE7yqCvKhJqGA=="
+        "requested": "[1.0.119, 1.0.119]",
+        "resolved": "1.0.119",
+        "contentHash": "OcgUNGkyVIaUoCiWvR+wbKY/IbhJbXpBlQms1i8ik/97YdMMzerugtsPt81MfpEOduzhUuXDGlv43v2teJJfrg=="
       },
       "nanoFramework.Iot.Device.Bmm150": {
         "type": "Direct",
-        "requested": "[1.2.1040, 1.2.1040]",
-        "resolved": "1.2.1040",
-        "contentHash": "AEESP55+plW7TP6Wwp8T3xHaesUdRH+EOXDGNgVQ3X1RjufdWDUnjWnyT4oJShRUuNwcY7C88yqvfuKHy6BLlA=="
+        "requested": "[1.2.1101, 1.2.1101]",
+        "resolved": "1.2.1101",
+        "contentHash": "7js9eVxgbBl48/0CX79m57NdkNPVaS/SKpvmWTJDrb+QpvHzQJrP3z2q5n1vkZqi4C0NRhEG6gnrQ2E1NDvWTg=="
       },
       "nanoFramework.Iot.Device.Common.NumberHelper": {
         "type": "Direct",
