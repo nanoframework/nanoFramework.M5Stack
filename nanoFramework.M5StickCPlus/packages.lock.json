@@ -34,9 +34,9 @@
       },
       "nanoFramework.Iot.Device.Button": {
         "type": "Direct",
-        "requested": "[1.2.1040, 1.2.1040]",
-        "resolved": "1.2.1040",
-        "contentHash": "hyxxuM3mw4c0h4QcqOKJ0JW3qhbtTVQsBucUs4y0FUZGGGT1ou97g964d/ok1OGE9bZvz6jOIgShSMcIcpF3bA=="
+        "requested": "[1.2.1101, 1.2.1101]",
+        "resolved": "1.2.1101",
+        "contentHash": "7RaeDLyeYOqB3QgIbt2ZGpGTJ5dI5LJ8+XD0VPEBTvAwAFpGSC+vOomQKQVdsC9zAFd8EPEIOVmUWKgYJx7V8A=="
       },
       "nanoFramework.Iot.Device.Buzzer": {
         "type": "Direct",

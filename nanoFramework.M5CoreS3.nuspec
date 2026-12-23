@@ -24,8 +24,8 @@
       <dependency id="nanoFramework.Hardware.Esp32" version="1.6.42" />
       <dependency id="nanoFramework.Iot.Device.Aw9523x" version="1.0.57" />
       <dependency id="nanoFramework.Iot.Device.Axp2101" version="1.0.82" />
-      <dependency id="nanoFramework.Iot.Device.Bmi270" version="1.0.57" />
-      <dependency id="nanoFramework.Iot.Device.Bmm150" version="1.2.1040" />
+      <dependency id="nanoFramework.Iot.Device.Bmi270" version="1.0.119" />
+      <dependency id="nanoFramework.Iot.Device.Bmm150" version="1.2.1101" />
       <dependency id="nanoFramework.Iot.Device.Common.NumberHelper" version="1.2.862" />
       <dependency id="nanoFramework.Iot.Device.Ft6xx6x" version="1.2.1028" />
       <dependency id="nanoFramework.Iot.Device.Ltr553AlsWa" version="1.0.59" />
