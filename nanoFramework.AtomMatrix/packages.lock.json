@@ -28,9 +28,9 @@
       },
       "nanoFramework.Graphics.Core": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.52, 2.0.0-preview.52]",
-        "resolved": "2.0.0-preview.52",
-        "contentHash": "U5NBB4BPpEzUo0ZcOVL1B/mzPjEHzU2oVsYzqgQgQ6S6YkmyCO2mtHOhKyvkWrDTtRXA1KYgp/8GBkMGfHDKDQ=="
+        "requested": "[2.0.0-preview.54, 2.0.0-preview.54]",
+        "resolved": "2.0.0-preview.54",
+        "contentHash": "ff4OweZPYC9M1bhkvsaw/xwnr1h72YuNk56eRjXkwthe2DhCsTf3QSvdPn0wbfmjm94wBe2LO6GcKSovwoGcZg=="
       },
       "nanoFramework.Hardware.Esp32": {
         "type": "Direct",
@@ -46,21 +46,21 @@
       },
       "nanoFramework.Iot.Device.Button": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.150, 2.0.0-preview.150]",
-        "resolved": "2.0.0-preview.150",
-        "contentHash": "5ZuIWASx2Te5RNHiFzi+uxcw0ichVFsRW6Qqn4/JkbX6ME5155WNAu30qRqcQOaY1pYHG5SBZ7ppKtpVVM4+kQ=="
+        "requested": "[2.0.0-preview.157, 2.0.0-preview.157]",
+        "resolved": "2.0.0-preview.157",
+        "contentHash": "eOObGxB14d5UYDLUpSlwTMEIY07Yo5xRBo5BeYoBubOUMpdG1e3n+xN3sZlrCXt8S6pjDH4BC8n+J6bUMK3ftw=="
       },
       "nanoFramework.Iot.Device.Mpu6886": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.150, 2.0.0-preview.150]",
-        "resolved": "2.0.0-preview.150",
-        "contentHash": "P1EjdLJaEXxFoAZmKtyowONmQ5QwOAsKZ1c3nJd3jRvSckc7w/kwBWQJ9cFtEqUHXcWVXIuEK2tUvGit0vswIQ=="
+        "requested": "[2.0.0-preview.157, 2.0.0-preview.157]",
+        "resolved": "2.0.0-preview.157",
+        "contentHash": "fVZFjIsjN5Z2gKuhO9o93Z021SIuNjPSkW8kZRsfTYV7z3L3OokiBLXy9FuPH1sj8cvzu+mxJwpFGAxf9HV1cg=="
       },
       "nanoFramework.Iot.Device.Ws28xx.Esp32": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.150, 2.0.0-preview.150]",
-        "resolved": "2.0.0-preview.150",
-        "contentHash": "RTJqNcdCizKxdEl12fVnqn+/s2IdxHroTIf9IRDirNClXD4cfrfaa7My2iOZmbilrcJHjVo3vgyvSMHfL3ht3Q=="
+        "requested": "[2.0.0-preview.157, 2.0.0-preview.157]",
+        "resolved": "2.0.0-preview.157",
+        "contentHash": "Dt3V+sThN89CHQSNU9EGM71YB79fZgwnKfuhtH+VDIbbu5ptD7nGQzHYDaEjmOKQ30jKKqsAoHp9KxCa62vKCQ=="
       },
       "nanoFramework.Runtime.Events": {
         "type": "Direct",

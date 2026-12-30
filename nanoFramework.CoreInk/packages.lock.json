@@ -28,9 +28,9 @@
       },
       "nanoFramework.Graphics.Core": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.52, 2.0.0-preview.52]",
-        "resolved": "2.0.0-preview.52",
-        "contentHash": "U5NBB4BPpEzUo0ZcOVL1B/mzPjEHzU2oVsYzqgQgQ6S6YkmyCO2mtHOhKyvkWrDTtRXA1KYgp/8GBkMGfHDKDQ=="
+        "requested": "[2.0.0-preview.54, 2.0.0-preview.54]",
+        "resolved": "2.0.0-preview.54",
+        "contentHash": "ff4OweZPYC9M1bhkvsaw/xwnr1h72YuNk56eRjXkwthe2DhCsTf3QSvdPn0wbfmjm94wBe2LO6GcKSovwoGcZg=="
       },
       "nanoFramework.Hardware.Esp32": {
         "type": "Direct",
@@ -40,15 +40,15 @@
       },
       "nanoFramework.Iot.Device.Button": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.150, 2.0.0-preview.150]",
-        "resolved": "2.0.0-preview.150",
-        "contentHash": "5ZuIWASx2Te5RNHiFzi+uxcw0ichVFsRW6Qqn4/JkbX6ME5155WNAu30qRqcQOaY1pYHG5SBZ7ppKtpVVM4+kQ=="
+        "requested": "[2.0.0-preview.157, 2.0.0-preview.157]",
+        "resolved": "2.0.0-preview.157",
+        "contentHash": "eOObGxB14d5UYDLUpSlwTMEIY07Yo5xRBo5BeYoBubOUMpdG1e3n+xN3sZlrCXt8S6pjDH4BC8n+J6bUMK3ftw=="
       },
       "nanoFramework.Iot.Device.Buzzer": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.150, 2.0.0-preview.150]",
-        "resolved": "2.0.0-preview.150",
-        "contentHash": "6JAUObOX4tmjvVW0LuwW8KZOi6q5Gp+uV7utKl7a3VBSp14siIrK46zruogu67MAQ+pCdLe8r1Ecrb/HrItONQ=="
+        "requested": "[2.0.0-preview.157, 2.0.0-preview.157]",
+        "resolved": "2.0.0-preview.157",
+        "contentHash": "TeaKYq5AibaELamPd50+JV+N44H7bV+qzjWxw9/h8u3gxStOtkb7yFmyXSOx8RiCBsnU6o+zYQlW8/fVoqMswA=="
       },
       "nanoFramework.Iot.Device.Common.NumberHelper": {
         "type": "Direct",
@@ -58,15 +58,15 @@
       },
       "nanoFramework.Iot.Device.ePaper": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.150, 2.0.0-preview.150]",
-        "resolved": "2.0.0-preview.150",
-        "contentHash": "Ln0mIqzJpvm92NrJBHUadQ1EySXuiQ0opIOiOKRN9m1jaj8s8n1U+hlPanOLSarcgPV+dS2tfpmLR3uAEf7+8g=="
+        "requested": "[2.0.0-preview.157, 2.0.0-preview.157]",
+        "resolved": "2.0.0-preview.157",
+        "contentHash": "M8tqWuTRww9VQmFdN5dxHR0iwUOvarkaXFWrY7bwWlKgn+RTSj+d+qVVfbOFHbFfN7hE4DUbsj1R1AwWdSEfaA=="
       },
       "nanoFramework.Iot.Device.Rtc": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.150, 2.0.0-preview.150]",
-        "resolved": "2.0.0-preview.150",
-        "contentHash": "5mZCopncTcM0uGHXTIZo6dZ/CpTKRQKswtjgJnj8f/gGFgfcWbSj3DrG7tQduVmLqLcjGQekM3hcwUF0L2yvKw=="
+        "requested": "[2.0.0-preview.157, 2.0.0-preview.157]",
+        "resolved": "2.0.0-preview.157",
+        "contentHash": "jFZ3B226NM+MRXPASjF5TzkGDnjhoPLNKofHdA9BnNOWBODs5ljz3yYua5IPyDJask/bQ8Be9lymuGUveGcLLQ=="
       },
       "nanoFramework.Runtime.Events": {
         "type": "Direct",

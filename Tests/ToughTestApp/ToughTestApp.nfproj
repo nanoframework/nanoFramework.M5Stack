@@ -25,19 +25,19 @@
   </ItemGroup>
   <ItemGroup>
     <Reference Include="Iot.Device.Axp192, Version=2.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
-      <HintPath>..\..\packages\nanoFramework.Iot.Device.Axp192.2.0.0-preview.150\lib\netnano1.0\Iot.Device.Axp192.dll</HintPath>
+      <HintPath>..\..\packages\nanoFramework.Iot.Device.Axp192.2.0.0-preview.157\lib\netnano1.0\Iot.Device.Axp192.dll</HintPath>
     </Reference>
     <Reference Include="Iot.Device.Chsc6540, Version=2.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
-      <HintPath>..\..\packages\nanoFramework.Iot.Device.Chsc6540.2.0.0-preview.150\lib\netnano1.0\Iot.Device.Chsc6540.dll</HintPath>
+      <HintPath>..\..\packages\nanoFramework.Iot.Device.Chsc6540.2.0.0-preview.157\lib\netnano1.0\Iot.Device.Chsc6540.dll</HintPath>
     </Reference>
     <Reference Include="mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
       <HintPath>..\..\packages\nanoFramework.CoreLibrary.2.0.0-preview.149\lib\netnano1.0\mscorlib.dll</HintPath>
     </Reference>
     <Reference Include="nanoFramework.Graphics, Version=2.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
-      <HintPath>..\..\packages\nanoFramework.Graphics.2.0.0-preview.52\lib\netnano1.0\nanoFramework.Graphics.dll</HintPath>
+      <HintPath>..\..\packages\nanoFramework.Graphics.2.0.0-preview.54\lib\netnano1.0\nanoFramework.Graphics.dll</HintPath>
     </Reference>
     <Reference Include="nanoFramework.Graphics.Core, Version=2.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
-      <HintPath>..\..\packages\nanoFramework.Graphics.Core.2.0.0-preview.52\lib\netnano1.0\nanoFramework.Graphics.Core.dll</HintPath>
+      <HintPath>..\..\packages\nanoFramework.Graphics.Core.2.0.0-preview.54\lib\netnano1.0\nanoFramework.Graphics.Core.dll</HintPath>
     </Reference>
     <Reference Include="nanoFramework.ResourceManager, Version=2.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
       <HintPath>..\..\packages\nanoFramework.ResourceManager.2.0.0-preview.22\lib\netnano1.0\nanoFramework.ResourceManager.dll</HintPath>
@@ -49,7 +49,7 @@
       <HintPath>..\..\packages\nanoFramework.Runtime.Native.2.0.0-preview.37\lib\netnano1.0\nanoFramework.Runtime.Native.dll</HintPath>
     </Reference>
     <Reference Include="nanoFramework.System.Collections, Version=2.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
-      <HintPath>..\..\packages\nanoFramework.System.Collections.2.0.0-preview.39\lib\netnano1.0\nanoFramework.System.Collections.dll</HintPath>
+      <HintPath>..\..\packages\nanoFramework.System.Collections.2.0.0-preview.44\lib\netnano1.0\nanoFramework.System.Collections.dll</HintPath>
     </Reference>
     <Reference Include="nanoFramework.System.Text, Version=2.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
       <HintPath>..\..\packages\nanoFramework.System.Text.2.0.0-preview.58\lib\netnano1.0\nanoFramework.System.Text.dll</HintPath>
